@@ -1,0 +1,3 @@
+authentication ka liye phle uuid ka use kiya kilogin krte hi uuid genrate hogi user k liye u can see that 
+in the  user.js controller.fir ek naya folder bnaya service jisme auth .js m maine hashmap bnaya 
+to map user to unique id.
